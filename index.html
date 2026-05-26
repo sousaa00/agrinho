@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoopAgro PR | Agro Forte, Futuro Sustentável</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="header-glass">
+        <nav class="navbar container">
+            <a href="#inicio" class="brand-group">
+                <img src="assets/img/logo.png" alt="Logo CoopAgro PR com folha e circuitos" class="logo-img">
+                <div class="logo-texto">CoopAgro<span>PR</span></div>
+            </a>
+            
+            <button id="btn-tema" class="btn-tema" aria-label="Alternar Modo Escuro/Claro">
+                <span id="icone-tema">🌙</span> 
+                <span class="texto-tema texto-oculto-mobile">Modo Escuro</span>
+            </button>
+            
+            <div class="nav-controls">
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#inicio" class="nav-item">Início</a></li>
+                    <li><a href="#acoes" class="nav-item">Nossas Ações</a></li>
+                    <li><a href="#simulador" class="btn-outline nav-item">Simulador</a></li>
+                </ul>
+                <div class="menu-toggle" id="menu-toggle">☰</div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="glow-effect"></div>
+            <div class="container hero-conteudo reveal">
+                <span class="badge">Projeto Agrinho 2026 - Paraná</span>
+                <h1>Tecnologia e Natureza em <span>Perfeito Equilíbrio</span></h1>
+                <p>Nossa plataforma une o conhecimento do campo à inovação tecnológica para construir um agronegócio mais forte, lucrativo e sustentável.</p>
+                <div class="hero-botoes">
+                    <a href="#simulador" class="btn-primario">Testar Simulador</a>
+                    <a href="#acoes" class="btn-secundario">Conhecer Ações</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="acoes" class="secao container">
+            <div class="header-secao reveal">
+                <span class="pre-titulo">Como Trabalhamos</span>
+                <h2>Inovação para o Campo</h2>
+                <p>Conheça as tecnologias que garantem um agro forte e um futuro sustentável.</p>
+            </div>
+
+            <div class="grid-cards-acoes">
+                <article class="card-acao reveal" style="transition-delay: 100ms;">
+                    <div class="card-icon">🛰️</div>
+                    <h3>Agricultura de Precisão</h3>
+                    <p>Mapeamento da variabilidade do solo para aplicar insumos apenas onde é necessário, economizando recursos e protegendo o meio ambiente.</p>
+                </article>
+                <article class="card-acao reveal" style="transition-delay: 200ms;">
+                    <div class="card-icon">🌱</div>
+                    <h3>Sistema de Plantio Direto</h3>
+                    <p>Manejo que mantém a palhada da safra anterior, prevenindo a erosão, mantendo a umidade da terra e capturando carbono.</p>
+                </article>
+                <article class="card-acao reveal" style="transition-delay: 300ms;">
+                    <div class="card-icon">💧</div>
+                    <h3>Gestão Hídrica Inteligente</h3>
+                    <p>Sensores e monitoramento para uso eficiente da água doce na irrigação, garantindo a produção sem desperdiçar recursos vitais.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="simulador" class="secao bg-claro">
+            <div class="container grid-simulador reveal">
+                <div class="simulador-texto">
+                    <h2>Simulador Inteligente</h2>
+                    <p>Descubra o impacto da adoção tecnológica na sua propriedade. Seus dados são convertidos em projeções reais de sustentabilidade.</p>
+                    <ul class="lista-passos">
+                        <li><strong>Passo 1:</strong> Preencha seu nome completo e o tamanho da área.</li>
+                        <li><strong>Passo 2:</strong> Selecione o nível de tecnologia a aplicar.</li>
+                        <li><strong>Passo 3:</strong> Clique e veja o relatório detalhado.</li>
+                    </ul>
+                </div>
+
+                <div class="box-calculadora">
+                    <form id="form-agro">
+                        <div class="grupo-input">
+                            <label for="nome-usuario">1. Seu Nome Completo:</label>
+                            <input type="text" id="nome-usuario" placeholder="Ex: Kaio Daniel de Souza da Costa" required>
+                        </div>
+                        <div class="grupo-input">
+                            <label for="area">Tamanho da Área Mapeada (Hectares):</label>
+                            <input type="number" id="area" min="1" placeholder="Ex: 120" required>
+                        </div>
+                        <div class="grupo-input">
+                            <label for="tecnologia">2. Pacote Tecnológico:</label>
+                            <select id="tecnologia" required>
+                                <option value="" disabled selected>Escolha uma opção...</option>
+                                <option value="convencional">Manejo Convencional (Baixa tecnologia)</option>
+                                <option value="direto">Plantio Direto (Média tecnologia)</option>
+                                <option value="agricultura_40">Agricultura 4.0 (Alta tecnologia + IoT)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-primario btn-block" id="btn-calcular">3. Gerar Relatório Sustentável</button>
+                    </form>
+
+                    <div id="status-carregamento" class="oculto">
+                        <div class="loader"></div>
+                        <p>Processando inteligência agronômica...</p>
+                    </div>
+
+                    <div id="resultado" class="oculto" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-institucional">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="assets/img/logo.png" alt="Logo CoopAgro PR" class="logo-footer-img">
+                <div class="logo-texto texto-branco">CoopAgro<span>PR</span></div>
+            </div>
+            
+            <div class="footer-textos">
+                <p class="footer-ano">&copy; 2026</p>
+                <p class="footer-curso">Técnico em Desenvolvimento de Sistemas</p>
+                <p class="footer-dev">Desenvolvido por <strong>Kaio Daniel de Souza da Costa</strong>. Todos os direitos reservados.</p>
+                <p class="footer-escola">Núcleo Regional de Campo Mourão, Paraná <br> Colégio Estadual Professor Ivone Soares Castanharo</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="btn-topo" aria-label="Voltar ao topo da página" class="oculto">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
